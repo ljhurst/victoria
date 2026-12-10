@@ -88,7 +88,7 @@ resource "aws_cloudwatch_log_group" "mcp" {
 }
 
 module "mcp_front" {
-  source = "git::https://github.com/ljhurst/stych.git//infra/modules/function-url-site?ref=v1.5.0"
+  source = "git::https://github.com/ljhurst/stych.git//infra/modules/function-url-site?ref=v1.12.0"
 
   domain_name    = local.mcp_domain
   function_url   = aws_lambda_function_url.mcp.function_url
